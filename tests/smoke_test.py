@@ -586,6 +586,7 @@ def main() -> int:
         ga.fill("#ghToken", "github_pat_" + "a" * 30); ga.click(".gh-form .save-btn"); ga.wait_for_timeout(1200)
         check(store["content"] is not None and "ok" in ga.get_attribute("#syncDot", "class") and "abgeglichen" in ga.inner_text("#ghMsg"), "Abgleich: erstes Gerät schreibt die Datei, Punkt grün")
         check("github_pat_" not in (store["content"] or ""), "Abgleich: Schlüssel steht nicht in der Datei")
+        check("Gesichert über den Abgleich" in ga.inner_text("#backupState") and ga.locator("#backupBadge").is_hidden(), "Abgleich: keine Erinnerung «Sicherung fällig»")
         gb = device(); gb.fill("#ghToken", "github_pat_" + "b" * 30); gb.click(".gh-form .save-btn"); gb.wait_for_timeout(1200)
         check(gb.locator("#schritt-0-vorbereitung .checklist li:not(.role-hidden) input").nth(0).is_checked(), "Abgleich: zweites Gerät übernimmt die Häkchen")
         gb.locator("#schritt-0-vorbereitung .checklist li:not(.role-hidden) input").nth(1).check(); gb.wait_for_timeout(5000)

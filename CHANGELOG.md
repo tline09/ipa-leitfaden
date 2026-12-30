@@ -11,6 +11,7 @@ Die erste Zeile mit Version und Datum wird von `src/build_html.py` gelesen und e
 ### Neu
 - Online auf GitHub Pages: https://tline09.github.io/ipa-leitfaden/
 - Abgleich zwischen Geräten (freiwillig): eigener GitHub-Schlüssel, Daten im privaten Repo `ipa-leitfaden-daten`; pro IPA gewinnt die neuere Änderung; Statuspunkt in der IPA-Leiste (grün, gelb, rot)
+- Mit verbundenem Abgleich keine Erinnerung «Sicherung fällig» mehr: das Repo ist die Sicherung
 - Gehostet als claude.ai-Artifact: «Sicherung speichern» und «Kalenderdatei» laufen über das Speichern der Plattform
 
 ## [2.0] – 2026-12-14

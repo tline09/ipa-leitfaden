@@ -784,7 +784,7 @@
       var row=el('div','data-btns');
       var s=document.createElement('button'); s.type='button'; s.className='link-btn'; s.textContent='Jetzt abgleichen'; s.addEventListener('click',ghSync); row.appendChild(s);
       var x=document.createElement('button'); x.type='button'; x.className='link-btn'; x.textContent='Trennen'; row.appendChild(x);
-      x.addEventListener('click',function(){ if(!confirm('Abgleich auf diesem Gerät trennen? Deine Daten bleiben hier und im Repo.')) return; gh=null; try{ localStorage.removeItem(GHKEY); }catch(e){} renderGh(); ghShow(''); });
+      x.addEventListener('click',function(){ if(!confirm('Abgleich auf diesem Gerät trennen? Deine Daten bleiben hier und im Repo.')) return; gh=null; try{ localStorage.removeItem(GHKEY); }catch(e){} renderGh(); ghShow(''); renderBackup(); });
       ghShow(ghState,ghText);
       return;
     }
@@ -804,9 +804,9 @@
       var r=rp.value.trim(), k=tk.value.trim();
       if(!/^[\w.-]+\/[\w.-]+$/.test(r)||k.length<20){ fm.textContent='Bitte Schlüssel und Repo (name/repo) prüfen.'; return; }
       gh={repo:r,token:k,file:GH_FILE}; try{ localStorage.setItem(GHKEY,JSON.stringify(gh)); }catch(err){}
-      renderGh(); ghSync(); });
+      renderGh(); renderBackup(); ghSync(); });
   }
-  renderGh(); ghShow('');
+  renderGh(); ghShow(''); renderBackup();
   if(gh) setTimeout(ghSync,300);
   document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='visible'&&gh) ghSync(); });
   window.addEventListener('online',function(){ if(gh) ghSync(); });
@@ -817,6 +817,8 @@
    */
   function renderBackup(){
     var el=$('backupState'); if(!el) return;
+    // Mit Abgleich über GitHub ist das Repo die Sicherung (jeder Abgleich ist eine Version): keine Erinnerung
+    if(typeof gh!=='undefined'&&gh){ el.textContent='Gesichert über den Abgleich im Repo. Ältere Stände findest du dort im Verlauf.'; el.classList.remove('due'); var b0=$('backupBadge'); if(b0){ b0.hidden=canStore; b0.textContent='Speichern nicht möglich'; } return; }
     var last=state.lastBackup?new Date(state.lastBackup):null, ch=state.changes||0;
     var days=last?Math.floor((Date.now()-last.getTime())/864e5):null;
     var hm2=last?last.toLocaleTimeString('de-CH',{hour:'2-digit',minute:'2-digit'}):'';
