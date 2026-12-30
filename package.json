@@ -1,0 +1,8 @@
+{
+  "name": "ipa-leitfaden",
+  "private": true,
+  "description": "Inoffizieller IPA-Leitfaden für Prüfungsexpert:innen – nur Werkzeuge für Tests",
+  "devDependencies": {
+    "axe-core": "^4.14.0"
+  }
+}

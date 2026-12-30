@@ -1,0 +1,55 @@
+{
+ "_beschreibung": "Welche Rolle einen Checklistenpunkt erledigt. Fehlt eine Nummer, gilt der Punkt für alle Rollen. Pflege: docs/WARTUNG.md, Abschnitt «Rollen».",
+ "_rollen": {
+  "HEX": "Hauptexpert:in",
+  "NEX": "Nebenexpert:in"
+ },
+ "c154": [
+  "HEX"
+ ],
+ "c155": [
+  "HEX"
+ ],
+ "c156": [
+  "HEX"
+ ],
+ "c157": [
+  "HEX"
+ ],
+ "c190": [
+  "HEX"
+ ],
+ "c191": [
+  "HEX"
+ ],
+ "c192": [
+  "HEX"
+ ],
+ "c193": [
+  "HEX"
+ ],
+ "c158": [
+  "HEX"
+ ],
+ "c159": [
+  "HEX"
+ ],
+ "c160": [
+  "HEX"
+ ],
+ "c194": [
+  "HEX"
+ ],
+ "c195": [
+  "HEX"
+ ],
+ "c168": [
+  "HEX"
+ ],
+ "c169": [
+  "HEX"
+ ],
+ "c170": [
+  "HEX"
+ ]
+}

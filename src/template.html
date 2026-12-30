@@ -1,0 +1,279 @@
+<!--
+  template.html – Gerüst der Webseite. src/build_html.py füllt die Platzhalter (im Code mit doppelten geschweiften Klammern):
+    «STYLES» src/styles.css · «SCRIPT» src/app.js · «FONTS» assets/fonts.css (Schrift eingebettet)
+    «BODY» Abschnitte aus content/Leitfaden.docx · «NAV» Navigation · «PRINTTOC» Inhaltsverzeichnis für den Druck
+    «VERSION», «STAND», «CHANGELOG» aus CHANGELOG.md · «INTRO» Einleitung aus dem Word · «MIGRATE» Umstellung alter Kennungen
+  Aufbau: Seitenleiste (aside) | Inhalt (main): IPA-Leiste, Banner, Titel, Karte «Meine IPA», Leitfaden | Dialoge.
+  Kennungen (id) werden von app.js und tests/smoke_test.py verwendet: nur zusammen ändern.
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.github.com; img-src data: blob:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="version" content="{{VERSION}}">
+<script>try{var d=localStorage.getItem('ipa-leitfaden-darstellung');if(d==='hell')document.documentElement.setAttribute('data-theme','light');else if(d==='dunkel')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<title>Leitfaden für Prüfungsexpert:innen – IPA ICT-Berufe, Kanton Bern · Version {{VERSION}}</title>
+<style>{{FONTS}}</style>
+<style>{{STYLES}}</style>
+</head>
+<body>
+<a class="skip" href="#inhalt-start">Direkt zum Inhalt</a>
+<div class="layout">
+<!-- Seitenleiste: Titel, Suche, IPA verwalten, Navigation, Hilfe, Sicherung und Druck. Auf dem Handy: Kopfzeile mit Menü -->
+<aside class="side" id="side" aria-label="Navigation und Einstellungen">
+  <!-- Kopf: Titel und Version; auf dem Handy fixierte Kopfzeile mit Hell/Dunkel, Suche und Menü -->
+  <div class="side-head">
+    <div><p class="brand"><a href="#inhalt-start" class="home-link" id="homeLink" title="Zum Start">Leitfaden für Prüfungsexpert:innen</a></p>
+    <p class="brand-sub">IPA ICT-Berufe · Kanton Bern · Version {{VERSION}}</p></div>
+    <button type="button" class="theme-btn theme-mob" data-theme-toggle><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button type="button" class="search-mbtn" data-open-search aria-label="Suchen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sideBody">Menü</button>
+  </div>
+  <div class="side-body" id="sideBody">
+  <button type="button" class="search-btn" data-open-search><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Suchen</span><kbd id="searchKbd">Ctrl K</kbd></button>
+  <!-- IPA verwalten: Neu, Umbenennen; Löschen und Zurücksetzen absichtlich unter «Weitere Aktionen» -->
+  <div class="ipa-box">
+    <p class="box-title" id="manageLabel">IPA verwalten</p>
+    <div class="ipa-actions">
+      <button type="button" class="act" id="addProfile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Neu</span></button>
+      <button type="button" class="act" id="renameProfile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>Umbenennen</span></button>
+    </div>
+    <details class="more-actions" id="moreActions">
+      <summary>Weitere Aktionen</summary>
+      <div class="ipa-actions">
+      <button type="button" class="act danger" id="resetAll" title="Alle Häkchen dieser IPA zurücksetzen" aria-label="Häkchen dieser IPA zurücksetzen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span>Zurücksetzen</span></button>
+      <button type="button" class="act danger" id="deleteProfile" title="Diese IPA löschen" aria-label="Diese IPA löschen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg><span>Löschen</span></button>
+      </div>
+    </details>
+    <p class="import-msg" id="resetMsg" role="status"></p>
+    <p class="retention" id="retention" hidden></p>
+    <p class="hint">Nur Kürzel, keine Namen von Kandidat:innen.</p>
+  </div>
+  <!-- Navigation: Gruppe «Meine IPA» (Reiter der Karte, Timer), danach die Abschnitte des Leitfadens («NAV») -->
+  <nav><p class="nav-group">Meine IPA</p><ol class="nav-list nav-ipa"><li><a href="#uebersicht" data-nav="uebersicht" hidden><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="nav-label">Übersicht aller IPAs</span></a></li><li><a href="#termine" data-nav="termine"><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span class="nav-label">Termine</span></a></li><li><a href="#zeit" data-nav="zeit"><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="nav-label">Zeiterfassung</span></a></li><li><a href="#timer" data-open-timer><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4"/><circle cx="12" cy="14" r="8"/><path d="M12 10v4l2 2"/></svg><span class="nav-label">Präsentations-Timer</span></a></li></ol>{{NAV}}</nav>
+  <button type="button" class="help-link" data-open-tour><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg><span>Hilfe: Einführung anzeigen</span></button>
+  <!-- Sicherung und Druck: Sicherung speichern/laden, Stand drucken, ganzen Leitfaden drucken -->
+  <details class="side-details" id="settings">
+    <summary id="settingsSummary"><span>Sicherung und Druck</span><span class="badge" id="backupBadge" hidden></span></summary>
+    <div class="side-details-body">
+      <p class="set-title first">Sicherung</p>
+      <button type="button" class="save-btn" id="exportBtn">Sicherung speichern</button>
+      <div class="data-btns"><button type="button" class="link-btn" id="importBtn">Sicherung laden</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
+      <p class="backup-state" id="backupState"></p>
+      <p class="hint">Die Häkchen liegen in diesem Browser. Mit dem Abgleich unten auch in deinem privaten Repo.</p>
+      <p class="import-msg" id="importMsg" role="status"></p>
+      <p class="storage-warn" id="storageWarn">Dein Browser erlaubt hier kein Speichern. Häkchen gehen beim Schliessen verloren.</p>
+      <p class="set-title">Abgleich zwischen Geräten</p>
+      <div id="ghBox" class="gh-box"></div>
+      <p class="set-title">Druck</p>
+      <button type="button" class="print-btn" id="printIpaBtn">Stand dieser IPA drucken …</button>
+      <button type="button" class="link-btn print-all" id="printBtn">Ganzen Leitfaden drucken (ca. 20 Seiten)</button>
+
+    </div>
+  </details>
+  </div>
+</aside>
+<!-- Inhalt -->
+<main id="inhalt-start" tabindex="-1">
+  <!-- Oben rechts (Desktop): Hilfe und Hell/Dunkel -->
+  <div class="top-actions">
+    <button type="button" class="theme-btn help-btn" data-open-tour aria-label="Hilfe: Einführung anzeigen" title="Hilfe: Einführung anzeigen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg></button>
+    <button type="button" class="theme-btn theme-desk" data-theme-toggle><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  </div>
+  <!-- IPA-Leiste: bleibt beim Scrollen oben; Auswahl der aktiven IPA, Beruf, Rolle, Schnellknöpfe, Fortschritt -->
+  <div class="ipa-bar screen-only" id="ipaBar" role="region" aria-label="Aktive IPA">
+    <span class="ipa-dot" aria-hidden="true"></span>
+    <select id="profile" aria-label="Aktive IPA wechseln"></select>
+    <span class="ipa-bar-meta" id="ipaBarMeta"></span>
+    <span class="bar-btns">
+      <button type="button" class="bar-btn" data-goto-tab="termine"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Termine</span></button>
+      <button type="button" class="bar-btn" data-goto-tab="zeit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Zeit erfassen</span></button>
+    </span>
+    <span class="sync-dot" id="syncDot" role="img" aria-label="Abgleich" hidden></span>
+    <span class="ipa-bar-prog"><span id="overallText">0 von 0</span> erledigt <span class="bar mini" role="progressbar" aria-label="Fortschritt dieser IPA" aria-valuemin="0" aria-valuemax="100" id="overallBar"><i></i></span></span>
+  </div>
+  <!-- Banner «Heute dran»: nächster Schritt nach den Fristen (renderPlan) -->
+  <div class="today" id="today" role="status" aria-live="polite">
+    <div class="today-text"><p class="today-kicker" id="todayKicker"></p><p class="today-main" id="todayMain"></p><p class="today-sub" id="todaySub"></p></div>
+    <a href="#" id="todayLink">Zum Schritt</a>
+  </div>
+  <!-- Titel, Stand und Hinweis «Inoffizielle Arbeitshilfe» -->
+  <header class="hero">
+    <h1>Leitfaden für Prüfungsexpert:innen – IPA ICT-Berufe, Kanton Bern</h1>
+    <p class="meta">Stand {{STAND}} · Kurzfassung für HEX und NEX · Informatiker:in EFZ Plattformentwicklung und Entwickler:in digitales Business EFZ · QV 2027</p>
+    <p class="lead">{{INTRO}}</p>
+    <p class="note" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Inoffizielle Arbeitshilfe, Entwurf.</strong> Kein Dokument von ICT-Berufsbildung Bern und noch nicht mit der Chefexpertin abgestimmt. Massgebend sind immer die aktuellen Dokumente in PkOrg und die Weisungen der Chefexpert:innen.</span></p>
+    <p class="info-note" id="berufNote" role="note" hidden></p>
+  </header>
+  <!-- Karte «Meine IPA»: Beruf, Rolle und Reiter Übersicht, Termine, Zeiterfassung -->
+  <section class="sec cockpit" id="cockpit" aria-labelledby="cockpit-h">
+    <div class="cockpit-head"><h2 id="cockpit-h"><span class="sec-title">Meine IPA</span></h2></div>
+    <div class="beruf-box" id="berufBox">
+      <p class="beruf-current" id="berufCurrent"><span class="bc-label">Beruf</span><strong id="berufName"></strong><button type="button" class="link-btn" id="berufChange">ändern</button></p>
+      <div class="beruf-pick" id="berufPick" role="group" aria-labelledby="berufQ">
+        <p class="bp-q" id="berufQ">Für welchen Beruf ist diese IPA?</p>
+        <div class="bp-grid">
+          <button type="button" class="bp" data-beruf="inf-pe"><b>Informatiker:in EFZ</b><span>Plattformentwicklung</span></button>
+          <button type="button" class="bp" data-beruf="inf-ae" hidden><b>Informatiker:in EFZ</b><span>Applikationsentwicklung</span></button>
+          <button type="button" class="bp" data-beruf="mm" hidden><b>Mediamatiker:in EFZ</b><span>berufsspezifische Inhalte folgen</span></button>
+          <button type="button" class="bp" data-beruf="edb"><b>Entwickler:in digitales Business EFZ</b><span>EDB</span></button>
+        </div>
+      </div>
+    <div id="ipaSettings" class="role-box">
+    <span class="role-label" id="roleLabel">Meine Rolle</span>
+    <div class="roles" id="roles" role="group" aria-labelledby="roleLabel">
+      <label title="Hauptexpert:in"><input type="checkbox" value="HEX"><span>HEX</span></label>
+      <label title="Nebenexpert:in"><input type="checkbox" value="NEX"><span>NEX</span></label>
+    </div>
+    <span class="hint">Ohne Auswahl erscheinen alle Punkte.</span>
+    </div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Meine IPA">
+      <button type="button" role="tab" id="tab-uebersicht" aria-controls="uebersicht" hidden>Übersicht</button>
+      <button type="button" role="tab" id="tab-termine" aria-controls="termine">Termine</button>
+      <button type="button" role="tab" id="tab-zeit" aria-controls="zeit">Zeiterfassung</button>
+    </div>
+  <!-- Reiter Übersicht (ab zwei offenen IPAs) -->
+  <section class="sec" id="uebersicht" role="tabpanel" aria-labelledby="tab-uebersicht" hidden>
+    <h2 class="panel-h" id="uebersicht-h"><span class="sec-title">Alle IPAs</span></h2>
+    <p class="screen-only">Stand aller IPAs auf einen Blick. «Öffnen» wechselt zur IPA.</p>
+    <div class="table-wrap"><table class="overview"><thead><tr><th>IPA</th><th>Beruf</th><th>Rolle</th><th>Nächster Termin</th><th>Offen</th><th><span class="sr-only">Aktion</span></th></tr></thead><tbody id="ovBody"></tbody></table></div>
+    <p class="ov-closed" id="ovClosed"></p>
+  </section>
+  <!-- Reiter Termine: Daten der IPA, berechnete Fristen, Kalenderdatei -->
+  <section class="sec planner" id="termine" role="tabpanel" aria-labelledby="tab-termine">
+    <h2 class="panel-h" id="termine-h">Termine dieser IPA</h2>
+    <p class="screen-only">Trage die Daten der aktiven IPA ein. Die Seite rechnet die Fristen aus und zeigt oben, was als Nächstes dran ist.</p>
+    <div class="grid">
+      <div class="field"><label for="pStart">Erster IPA-Tag</label><input type="date" id="pStart"></div>
+      <div class="field"><label for="pEnd">Letzter IPA-Tag (Abgabe)</label><input type="date" id="pEnd"></div>
+      <div class="field"><label for="pHalf">Letzter Tag ist</label><select id="pHalf"><option value="full">Ganzer Tag (bis 18:00)</option><option value="half">Halbtag (bis 13:00)</option></select></div>
+      <div class="field"><label for="pPres">Präsentation (falls schon fix)</label><input type="date" id="pPres"></div>
+      <div class="field" style="grid-column:1/-1"><fieldset><legend>An diesen Wochentagen wird an der IPA gearbeitet</legend>
+        <div class="days" id="pDays">
+          <label><input type="checkbox" value="1"><span>Mo</span></label><label><input type="checkbox" value="2"><span>Di</span></label><label><input type="checkbox" value="3"><span>Mi</span></label><label><input type="checkbox" value="4"><span>Do</span></label><label><input type="checkbox" value="5"><span>Fr</span></label>
+        </div></fieldset>
+        <p class="field-hint">Daraus berechnet die Seite, welches Datum der 2. oder 5.–7. IPA-Tag ist. Feiertage und Ferien sind nicht berücksichtigt.</p>
+      </div>
+    </div>
+    <p class="plan-msg" id="planMsg">Trage den ersten und den letzten IPA-Tag ein, dann erscheinen hier die Termine.</p>
+    <ul class="dates" id="dates" hidden></ul>
+    <button type="button" class="ics-btn screen-only" id="icsBtn" hidden>Termine als Kalenderdatei speichern (.ics)</button>
+    <details class="ics-help screen-only" id="icsHelp" hidden>
+      <summary>So kommen die Termine in deinen Kalender</summary>
+      <ol>
+        <li>Mit dem Knopf oben die Datei speichern.</li>
+        <li><strong>Outlook (Windows):</strong> Datei doppelklicken und die Termine übernehmen. <strong>Outlook im Browser oder neues Outlook:</strong> im Kalender «Kalender hinzufügen» → «Aus Datei hochladen». <strong>Apple Kalender:</strong> Datei doppelklicken. <strong>Google Kalender:</strong> Einstellungen → «Importieren und exportieren».</li>
+        <li>Die Termine sind ganztägig. Vor der Abgabe erinnert der Kalender einen Tag vorher, vor der Abrechnungsfrist eine Woche vorher.</li>
+      </ol>
+      <p><strong>Wichtig:</strong> Ändern sich Daten der IPA, aktualisiert der Kalender bereits importierte Termine nicht. Alte Termine dieser IPA löschen und die Datei neu importieren.</p>
+    </details>
+  </section>
+  <!-- Reiter Zeiterfassung: Formular, Liste, Zusammenfassung für PkOrg -->
+  <section class="sec planner" id="zeit" role="tabpanel" aria-labelledby="tab-zeit" hidden>
+    <h2 class="panel-h" id="zeit-h"><span class="sec-title">Zeiterfassung dieser IPA</span></h2>
+    <p class="screen-only">Erfasse deine Zeit laufend. Am Schluss ist alles so zusammengefasst, wie du es in PkOrg einträgst: eine Zeile pro Aufgabe, auf 15 Minuten gerundet, mit Kommentar.</p>
+    <div class="tf screen-only">
+      <div class="field"><label for="tDate">Datum</label><input type="date" id="tDate"></div>
+      <div class="field"><label for="tTask">Aufgabe</label><select id="tTask"></select></div>
+      <div class="field"><span class="role-label" id="tDurL">Dauer</span>
+        <div class="dur" role="group" aria-labelledby="tDurL"><input type="number" id="tH" min="0" max="24" value="0" aria-label="Stunden"><span>Std.</span><input type="number" id="tM" min="0" max="59" step="5" value="0" aria-label="Minuten"><span>Min.</span></div>
+        <div class="quick" id="tQuick"><button type="button" data-add="15">+15</button><button type="button" data-add="30">+30</button><button type="button" data-add="60">+1 Std.</button></div></div>
+      <div class="field"><label for="tTravel">Reise</label><select id="tTravel"><option value="">keine</option><option value="oev">ÖV (Halbtax 2. Kl.)</option><option value="km">Auto</option></select>
+        <div class="t-amt" id="tAmtF" hidden><input type="number" id="tAmt" min="0" step="0.1" aria-label="Betrag in CHF oder Kilometer"><span id="tAmtL">CHF</span></div></div>
+      <div class="field tf-note"><label for="tNote">Kommentar für PkOrg</label><input type="text" id="tNote" maxlength="120" placeholder="z. B. Erstbesuch online inkl. Vorbereitung"></div>
+      <div class="field tf-add"><button type="button" class="btn" id="tAdd">Erfassen</button></div>
+    </div>
+    <p class="hint screen-only">Kommentare ohne Namen von Personen oder Betrieben. <span id="tMsg" class="t-msg" role="status"></span></p>
+    <div id="tList"></div>
+    <div id="tSum"></div>
+  </section>
+  </section>
+  <!-- Übergang zum Leitfaden; danach die Abschnitte aus dem Word («BODY») -->
+  <p class="guide-start" aria-hidden="true"><span>Leitfaden</span></p>
+  <div class="print-only print-toc"><h2>Inhalt</h2>{{PRINTTOC}}</div>
+  {{BODY}}
+  <details class="version screen-only">
+    <summary>Version {{VERSION}} · Stand {{STAND}} · Änderungen anzeigen</summary>
+    {{CHANGELOG}}
+  </details>
+</main>
+</div>
+<!-- Präsentations-Timer (Vollbild-Ebene) -->
+<div class="timer" id="timer" role="dialog" aria-modal="true" aria-labelledby="timer-h" hidden>
+  <div class="timer-inner">
+    <div class="timer-top">
+      <h2 id="timer-h">Präsentations-Timer</h2>
+      <span class="tm-ipa" id="tmIpa"></span>
+      <button type="button" class="btn secondary" id="tmFull">Vollbild</button>
+      <button type="button" class="btn" id="tmClose">← Zurück zum Leitfaden</button>
+    </div>
+    <ol class="tm-phases" id="tmPhases"></ol>
+    <div class="tm-main" aria-live="polite">
+      <p class="tm-phase" id="tmPhase"></p>
+      <p class="tm-clock" id="tmClock">00:00</p>
+      <p class="tm-status" id="tmStatus"></p>
+      <p class="tm-sub" id="tmSub"></p>
+    </div>
+    <div class="tm-controls">
+      <button type="button" class="btn" id="tmStart">Start</button>
+      <button type="button" class="btn secondary" id="tmNext">Nächste Phase</button>
+      <button type="button" class="btn secondary" id="tmReset">Zurücksetzen</button>
+      <button type="button" class="btn" id="tmBack" hidden>Zurück zum Leitfaden</button>
+    </div>
+    <p class="tm-total" id="tmTotal"></p>
+    <div class="tm-summary" id="tmSummary" hidden>
+      <strong>Ergebnis für deine Notizen</strong>
+      <textarea id="tmText" rows="6" readonly></textarea>
+      <button type="button" class="btn" id="tmCopy">Kopieren</button> <span id="tmCopyMsg" role="status"></span>
+    </div>
+    <p class="tm-hint">Der Timer läuft weiter, wenn du zum Leitfaden zurückkehrst (auch mit Esc). Die Pause zählt nicht zu den 60 Minuten.</p>
+  </div>
+</div>
+<button type="button" class="timer-pill" id="timerPill" hidden>Timer läuft</button>
+<!-- Dialog «Stand dieser IPA drucken» / «Abschlussstand drucken» -->
+<div class="pdlg-back screen-only" id="pdlg" role="dialog" aria-modal="true" aria-labelledby="pdlg-h" hidden>
+  <div class="pdlg">
+    <h2 id="pdlg-h">Stand dieser IPA drucken</h2>
+    <p class="pdlg-ipa" id="pdlgIpa"></p>
+    <fieldset><legend>Inhalt</legend>
+      <label><input type="checkbox" id="pdT" checked> Termine</label>
+      <label><input type="checkbox" id="pdZ" checked> Zeiterfassung und Abrechnung</label>
+      <label><input type="checkbox" id="pdC" checked> Checklisten</label>
+    </fieldset>
+    <fieldset id="pdModeF"><legend>Checklistenpunkte</legend>
+      <label><input type="radio" name="pdM" value="all" checked> alle</label>
+      <label><input type="radio" name="pdM" value="open"> nur offene</label>
+      <label><input type="radio" name="pdM" value="done"> nur erledigte</label>
+    </fieldset>
+    <p class="hint" id="pdInfo"></p>
+    <div class="pdlg-actions"><button type="button" class="btn" id="pdGo">Drucken</button><button type="button" class="btn secondary" id="pdCancel">Abbrechen</button></div>
+  </div>
+</div>
+<button type="button" class="to-top" id="toTop" aria-label="Nach oben zum Start" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span>Start</span></button>
+<!-- Suche (Ctrl+K) -->
+<div class="srch-back screen-only" id="srch" role="dialog" aria-modal="true" aria-label="Im Leitfaden suchen" hidden>
+  <div class="srch">
+    <div class="srch-head"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="srchInput" placeholder="Suchen, z. B. Arztzeugnis, IPERKA, A12 …" autocomplete="off" aria-controls="srchList">
+      <button type="button" id="srchClose">Esc</button></div>
+    <ul class="srch-list" id="srchList" role="listbox" aria-label="Suchergebnisse"></ul>
+  </div>
+</div>
+<!-- Einführung (7 Schritte) -->
+<div class="pdlg-back screen-only" id="tour" role="dialog" aria-modal="true" aria-labelledby="tourH" hidden>
+  <div class="pdlg tour">
+    <p class="tour-step" id="tourStep"></p>
+    <h2 id="tourH"></h2>
+    <p class="tour-text" id="tourText"></p>
+    <div class="tour-dots" id="tourDots" aria-hidden="true"></div>
+    <div class="pdlg-actions"><button type="button" class="btn secondary" id="tourSkip">Überspringen</button><span class="tour-sp"></span><button type="button" class="btn secondary" id="tourPrev">Zurück</button><button type="button" class="btn" id="tourNext">Weiter</button></div>
+  </div>
+</div>
+<div id="printArea" aria-hidden="true"></div>
+<!-- Logik (src/app.js) -->
+<script>{{SCRIPT}}</script>
+</body>
+</html>

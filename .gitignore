@@ -1,0 +1,24 @@
+# Erzeugte Dateien – werden vom Build bzw. von GitHub Actions erstellt
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Word-Sperrdateien und temporäre Dateien
+~$*.docx
+*.tmp
+
+# Lokale Sicherungen der Webseite (enthalten persönliche Häkchen und Termine)
+ipa-leitfaden-sicherung-*.json
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node-Pakete für Tests (axe-core), werden mit npm ci installiert
+node_modules/

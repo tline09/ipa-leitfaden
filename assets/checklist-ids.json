@@ -1,0 +1,958 @@
+{
+ "c001": {
+  "abschnitt": "archiv/bewertung-der-kriterienkatalog",
+  "text": "Validierung: Passen die gewählten Kriterien zum Auftrag? Ein Kriterium ohne Bezug zur Arbeit kann man nicht bewerten.",
+  "entfernt": true
+ },
+ "c002": {
+  "abschnitt": "archiv/bewertung-der-kriterienkatalog",
+  "text": "Angepasste Wahlkriterien: Punkte messbar, Logik «Anzahl erfüllter Punkte» beibehalten",
+  "entfernt": true
+ },
+ "c003": {
+  "abschnitt": "archiv/fachliche-grundlage-plattformentwicklung",
+  "text": "Hat die Arbeit Anteile auf Stufe K4 oder K5 (analysieren, konzipieren)? Nur installieren und konfigurieren (K3) ist zu wenig.",
+  "entfernt": true
+ },
+ "c004": {
+  "abschnitt": "archiv/fachliche-grundlage-plattformentwicklung",
+  "text": "Gibt es ein Testkonzept für Funktion, Leistung und Sicherheit?",
+  "entfernt": true
+ },
+ "c005": {
+  "abschnitt": "archiv/fachliche-grundlage-plattformentwicklung",
+  "text": "Wird Sicherheit in allen Projektphasen berücksichtigt?",
+  "entfernt": true
+ },
+ "c006": {
+  "abschnitt": "archiv/fachliche-grundlage-plattformentwicklung",
+  "text": "Lassen sich die Pflichtwahl- und Wahlkriterien klar einer Handlungskompetenz zuordnen?",
+  "entfernt": true
+ },
+ "c007": {
+  "abschnitt": "archiv/fachliche-grundlage-plattformentwicklung",
+  "text": "Sind die Beteiligten einbezogen (Lösungsvorschlag, Übergabe, Information)?",
+  "entfernt": true
+ },
+ "c008": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Neue Expert:innen: EHB-Basiskurs besuchen (obligatorisch, kann abgerechnet werden)",
+  "entfernt": true
+ },
+ "c009": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Jährliche Infoveranstaltung für Expert:innen besuchen (1 Stunde abrechenbar, nur wenn du eine IPA übernimmst)",
+  "entfernt": true
+ },
+ "c010": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "PkOrg-Profil vollständig und aktuell, Option «AHV-Abzug gewünscht» auf «Ja». Ohne diese Angaben gibt es keine Auszahlung.",
+  "entfernt": true
+ },
+ "c011": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Abrechnungsart wählen: privat (Lohn über ICT-Berufsbildung Bern) oder über den Arbeitgeber (Rechnung nach Freigabe)",
+  "entfernt": true
+ },
+ "c012": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Alle Dokumente der aktuellen Runde aus PkOrg herunterladen; ältere Versionen gelten nicht mehr",
+  "entfernt": true
+ },
+ "c013": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Wer weniger als 6 IPA abgenommen hat: 2–3 Erstbesuche als NEX einplanen",
+  "entfernt": true
+ },
+ "c014": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Arbeit fachlich passend wählen: Als HEX musst du alle Themen der Arbeit beurteilen können, als NEX einzelne Teile",
+  "entfernt": true
+ },
+ "c015": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Möglichst nahe Arbeiten wählen (Reisezeit)",
+  "entfernt": true
+ },
+ "c016": {
+  "abschnitt": "archiv/schritt-0-vorbereitung",
+  "text": "Kalender mit Startwoche, Durchführungszeit und Stichtag «Einreichung bis» abgleichen. So musst du später nichts zurückgeben.",
+  "entfernt": true
+ },
+ "c017": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Nur im Validierungsdialog schreiben (nicht in der History) und die richtige Empfängergruppe wählen",
+  "entfernt": true
+ },
+ "c018": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Echte praktische Arbeit mit Nutzen für den Betrieb, keine reine Konzeptarbeit",
+  "entfernt": true
+ },
+ "c019": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "HKB a, b, c und die Bereiche der Fachrichtung sind abgedeckt",
+  "entfernt": true
+ },
+ "c020": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Auftrag klar beschrieben; das Ergebnis lässt sich messen oder beobachten",
+  "entfernt": true
+ },
+ "c021": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Aufgabenstellung vollständig: Ausgangslage, Ziele, Bestandteile, Mittel, Vorarbeiten, Vorkenntnisse, neue Lerninhalte, Arbeiten der letzten 6 Monate",
+  "entfernt": true
+ },
+ "c022": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Standardkriterien A1–A12 sind vorgegeben (A12 ist seit Dezember 2025 ein einziges Kriterium)",
+  "entfernt": true
+ },
+ "c023": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "A13 und A14: Pflichtwahlkriterien, unverändert aus dem Katalog, aus HKB B–H",
+  "entfernt": true
+ },
+ "c024": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "A15–A22: 8 Wahlkriterien, übernommen, angepasst oder neu, decken die ganze Arbeit ab",
+  "entfernt": true
+ },
+ "c025": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Firmenstandards beigelegt? Sonst gelten vereinbarte Best Practices bzw. die IPA-Coding-Conventions.",
+  "entfernt": true
+ },
+ "c026": {
+  "abschnitt": "archiv/schritt-1-validierung",
+  "text": "Besuche: vor Ort nur, wenn es in den Bemerkungen steht; sonst online",
+  "entfernt": true
+ },
+ "c027": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Dich über PkOrg beim Betrieb vorstellen und sagen, wie man dich erreicht",
+  "entfernt": true
+ },
+ "c028": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Ab jetzt alles in der History festhalten: Mails einfügen, Anrufe mit Stichworten notieren",
+  "entfernt": true
+ },
+ "c029": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Termine mit der Terminumfrage in PkOrg abmachen",
+  "entfernt": true
+ },
+ "c030": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Erstbesuch spätestens am 2. IPA-Tag",
+  "entfernt": true
+ },
+ "c031": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Zweitbesuch zwischen dem 5. und 7. IPA-Tag, online",
+  "entfernt": true
+ },
+ "c032": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Präsentation 8–16 Tage nach der Abgabe",
+  "entfernt": true
+ },
+ "c033": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "NEX nur einladen, wenn sie oder er neu ist",
+  "entfernt": true
+ },
+ "c034": {
+  "abschnitt": "archiv/schritt-2-kontakt-und-termine",
+  "text": "Deine Kontaktkanäle regelmässig prüfen",
+  "entfernt": true
+ },
+ "c035": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Alle stellen sich vor (HEX, NEX falls dabei, Kandidat:in, vF)",
+  "entfernt": true
+ },
+ "c036": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Rollen erklären",
+  "entfernt": true
+ },
+ "c037": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "vF: führt das Beobachtungsprotokoll, mindestens ein Eintrag pro IPA-Tag (Fragen, Probleme, Hilfen). Sie lädt es vor der Präsentation mit der Bewertung hoch, sichtbar nur für Expert:innen und vF.",
+  "entfernt": true
+ },
+ "c038": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Kandidat:in: schreibt ein Protokoll zu jedem Besuch und lädt es bis 12:00 Uhr am nächsten IPA-Tag hoch. Du prüfst es auf Missverständnisse.",
+  "entfernt": true
+ },
+ "c039": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Alle Mittel vorhanden? Ungestörtes Arbeiten möglich? Keine anderen Aufgaben neben der IPA (nicht erlaubt). Probleme meldest du der CEX.",
+  "entfernt": true
+ },
+ "c040": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Die Kandidat:in erklärt die Aufgabe in eigenen Worten und schätzt die Schwierigkeit von 1 bis 10; die vF bestätigt",
+  "entfernt": true
+ },
+ "c041": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Offene Fragen aus der Validierung klären und protokollieren lassen",
+  "entfernt": true
+ },
+ "c042": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Sagen, worauf du Wert legst, ohne Umfang oder Inhalt zu ändern. Die validierte Aufgabe gilt auch für dich.",
+  "entfernt": true
+ },
+ "c043": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Kriterienkatalog und Dokumentvorgabe gelesen? Infoveranstaltung besucht oder Aufzeichnung angeschaut?",
+  "entfernt": true
+ },
+ "c044": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Fragen zu A1–A12 klären. Die Projektmethode muss begründet sein; «weil der Betrieb sie nutzt» reicht nicht.",
+  "entfernt": true
+ },
+ "c045": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "A13 und A14 besprechen",
+  "entfernt": true
+ },
+ "c046": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "A15–A22: Was braucht es für Gütestufe 3?",
+  "entfernt": true
+ },
+ "c047": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Zeitplan besprechen (auch agil mit sichtbaren Sprints) und mit dem Arbeitsjournal vergleichen",
+  "entfernt": true
+ },
+ "c048": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Hilfen inkl. KI im Arbeitsjournal und im Bericht angeben: Grund, Quelle mit Link und Datum, was übernommen wurde. Fehlt das, kann es als Plagiat gelten (Note 1.0).",
+  "entfernt": true
+ },
+ "c049": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Krankheit oder Unfall: Die Kandidat:in meldet sich telefonisch bei dir; Arztzeugnis ab dem ersten Tag",
+  "entfernt": true
+ },
+ "c050": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Abgabe als PDF in PkOrg am letzten Tag: bis 13:00 Uhr (Halbtag) oder 18:00 Uhr (ganzer Tag). Massgebend ist der Zeitpunkt des Signierens.",
+  "entfernt": true
+ },
+ "c051": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Keine Toleranz: Jede Verspätung kostet mindestens eine halbe Note.",
+  "entfernt": true
+ },
+ "c052": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Selbst geschriebener Code gehört ins Abgabedokument; fremder Code muss erkennbar sein; unverändert generierter Code muss nicht hinein",
+  "entfernt": true
+ },
+ "c053": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Über 40 MB: Hauptdokument und Anhang trennen; ZIP-Anhang höchstens 80 MB",
+  "entfernt": true
+ },
+ "c054": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Backup: Dafür ist die Kandidat:in selbst verantwortlich",
+  "entfernt": true
+ },
+ "c055": {
+  "abschnitt": "archiv/schritt-3-erstbesuch",
+  "text": "Nächste Termine bestätigen, Sitzungszimmer empfehlen, Erreichbarkeit wiederholen, Fragen klären",
+  "entfernt": true
+ },
+ "c056": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Ein paar kurze Fragen zu Themen der IPA vorbereiten (als Vorgeschmack aufs Fachgespräch)",
+  "entfernt": true
+ },
+ "c057": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Die Kandidat:in schreibt wieder ein Protokoll bis zum nächsten IPA-Tag",
+  "entfernt": true
+ },
+ "c058": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Aktuellen Zeitplan zeigen lassen; Abweichungen begründen lassen",
+  "entfernt": true
+ },
+ "c059": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Arbeitsjournal anschauen: Gründe für Abweichungen, letzte Einträge, Angaben zu Hilfen",
+  "entfernt": true
+ },
+ "c060": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Produkt zeigen lassen und dazu Fragen stellen",
+  "entfernt": true
+ },
+ "c061": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Teile, die nicht zum Rest passen, ansprechen (Hinweis auf nicht deklarierte KI?)",
+  "entfernt": true
+ },
+ "c062": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Tipps zu fehlenden oder schwachen Teilen geben",
+  "entfernt": true
+ },
+ "c063": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Ablauf des letzten Termins erklären: Präsentation 15–20 Min. (Abweichung gibt Abzug), Demo 5–10 Min., Fachgespräch mit 6 Themenkomplexen zu je etwa 5 Min.",
+  "entfernt": true
+ },
+ "c064": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Mit der vF allein sprechen: Eindruck abholen, Tipps zur Bewertung geben; sie bewertet innert 5 Arbeitstagen nach der Abgabe",
+  "entfernt": true
+ },
+ "c065": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Falls gewünscht: Die vF bereitet Fachfragen vor (hochladen, nicht sichtbar für die Kandidat:in). Teil C sehen nur die Expert:innen.",
+  "entfernt": true
+ },
+ "c066": {
+  "abschnitt": "archiv/schritt-4-zweitbesuch",
+  "text": "Eignung des Betriebs beobachten; Zweifel per Mail an die CEX",
+  "entfernt": true
+ },
+ "c067": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Titelblatt in dieser Reihenfolge: Betrieb, Berufsfachschule, Expert:innen (VEX, HEX, NEX), vF und Berufsbildner:in, Fachrichtung, Projektmethode, Jahr und Kanton, Datum",
+  "entfernt": true
+ },
+ "c068": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Inhaltsverzeichnis mit höchstens 3 Ebenen",
+  "entfernt": true
+ },
+ "c069": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Aufgabenstellung 1:1 aus PkOrg übernommen (nur Formatierung und Rechtschreibung angepasst)",
+  "entfernt": true
+ },
+ "c070": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Standards, Schutzbedarfsanalyse, Ablage und Backup mit Nachweisen (z. B. Backup-Log, Commit-History)",
+  "entfernt": true
+ },
+ "c071": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Projektmethode beschrieben und begründet; Abweichungen vom Standard erklärt",
+  "entfernt": true
+ },
+ "c072": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Projektorganisation, Zeitplan, Arbeitsjournal und persönliches Fazit vorhanden",
+  "entfernt": true
+ },
+ "c073": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Teil 2 für Fachpersonen nachvollziehbar; im Anhang Besuchsprotokolle und Code (nicht nur als ZIP)",
+  "entfernt": true
+ },
+ "c074": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Grundsatz: Bewertet wird nur, was im Bericht, im Anhang oder an der Präsentation vorkommt",
+  "entfernt": true
+ },
+ "c075": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "NEX zugeteilt? Sonst die CEX kontaktieren.",
+  "entfernt": true
+ },
+ "c076": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Mit der NEX absprechen, wer in PkOrg schreibt: Die NEX hat keine eigene Maske, Einträge können sich überschreiben. Tipp: Die zweite Person ergänzt die Begründung und setzt ihre Punktzahl in Klammern.",
+  "entfernt": true
+ },
+ "c077": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Bist du gleicher Meinung wie die vF, übernimm ihre Bewertung und Begründung",
+  "entfernt": true
+ },
+ "c078": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Begründungen verständlich schreiben, mit Seitenzahl. Besonders wichtig, wenn die IPA ungenügend ist.",
+  "entfernt": true
+ },
+ "c079": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Bewertung mit der NEX abgleichen",
+  "entfernt": true
+ },
+ "c080": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Mehr als 6 Themenkomplexe vorbereiten, je 5–7 Fragen, jede in unter einer Minute beantwortbar",
+  "entfernt": true
+ },
+ "c081": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Fragen eng an der IPA, auch zur Theorie dahinter, auf EFZ-Niveau",
+  "entfernt": true
+ },
+ "c082": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Keine Fragen, bei denen gezeichnet oder geschrieben werden muss",
+  "entfernt": true
+ },
+ "c083": {
+  "abschnitt": "archiv/schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Bei Verdacht auf viel KI: Inhalte erklären lassen",
+  "entfernt": true
+ },
+ "c084": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "HEX eröffnet; die NEX stellt sich vor, wenn sie zum ersten Mal dabei ist",
+  "entfernt": true
+ },
+ "c085": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Präsentation: Hochdeutsch, 15–20 Minuten, keine Fragen. Zeit stoppen, leise Notizen machen.",
+  "entfernt": true
+ },
+ "c086": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Demo: 5–10 Minuten, Mundart erlaubt, Verständnisfragen erlaubt",
+  "entfernt": true
+ },
+ "c087": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Kurze Pause anbieten (zählt nicht zur Zeit)",
+  "entfernt": true
+ },
+ "c088": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Fachgespräch: Mundart erlaubt, die vF schweigt, keine weiteren Personen im Raum, 6 Themenkomplexe zu je etwa 5 Minuten",
+  "entfernt": true
+ },
+ "c089": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Unbeantwortete Fragen zählen als falsch; sagt die Kandidat:in «weiss ich nicht», darfst du eine andere Frage stellen",
+  "entfernt": true
+ },
+ "c090": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Reihenfolge: zuerst Fragen der vF (falls vorbereitet), dann NEX, am Schluss HEX",
+  "entfernt": true
+ },
+ "c091": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "vF nach dem Gesamteindruck fragen; auf die Gütestufen hinweisen",
+  "entfernt": true
+ },
+ "c092": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Mit Teil C beginnen, solange alles frisch ist (nur Expert:innen)",
+  "entfernt": true
+ },
+ "c093": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Nur die Kriterien besprechen, bei denen ihr anders bewertet als die vF",
+  "entfernt": true
+ },
+ "c094": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Ergibt sich 3.9, die strittigen Kriterien noch einmal prüfen",
+  "entfernt": true
+ },
+ "c095": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Seid ihr euch nicht einig, tragt das im System ein; dann entscheidet eine weitere Expert:in bzw. die CEX (es gibt keine Notenkonferenz mehr)",
+  "entfernt": true
+ },
+ "c096": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "vF daran erinnern: weder Punkte noch Note an die Kandidat:in weitergeben; die Note teilt das MBA mit",
+  "entfernt": true
+ },
+ "c097": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Signieren durch HEX, NEX und vF",
+  "entfernt": true
+ },
+ "c098": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Eignet sich die vF als Expert:in, weise sie auf das Formular auf der Website von ICT-Berufsbildung Bern hin",
+  "entfernt": true
+ },
+ "c099": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Kandidat:in zurückholen; ehrliches, wertschätzendes Feedback ohne Note und ohne «bestanden»",
+  "entfernt": true
+ },
+ "c100": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Erklären, dass das Amt die Note mitteilt; nach den weiteren Plänen fragen; verabschieden",
+  "entfernt": true
+ },
+ "c101": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Dossier in PkOrg vollständig und für eine Beschwerde nachvollziehbar; Signaturen vorhanden",
+  "entfernt": true
+ },
+ "c102": {
+  "abschnitt": "archiv/schritt-6-praesentation-bewertung-feedback",
+  "text": "Aufwand in PkOrg abrechnen",
+  "entfernt": true
+ },
+ "c103": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "In PkOrg über das $-Symbol in der Übersicht erfassen und laufend speichern",
+  "entfernt": true
+ },
+ "c104": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Auf 15 Minuten runden; pro Aufgabe gibt es nur ein Feld, mehrere Tage zusammenzählen",
+  "entfernt": true
+ },
+ "c105": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Jede Eingabe mit einem kurzen, verständlichen Kommentar; Mehrzeit begründen",
+  "entfernt": true
+ },
+ "c106": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Telefonate und Mails der jeweiligen IPA zuordnen",
+  "entfernt": true
+ },
+ "c107": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Reisespesen: Halbtax 2. Klasse oder CHF –.70 pro km; Personen aus anderen Kantonen rechnen ab der Berner Kantonsgrenze",
+  "entfernt": true
+ },
+ "c108": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Infoveranstaltung und EHB-Kurs unter «Leistungsabrechnung → nicht eingereichte Leistungen → Hinzufügen» erfassen",
+  "entfernt": true
+ },
+ "c109": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Erst nach Abschluss der IPA einreichen; danach kannst du nichts mehr nachtragen",
+  "entfernt": true
+ },
+ "c110": {
+  "abschnitt": "archiv/schritt-7-abrechnung-und-abschluss",
+  "text": "Fristen: einreichen bis 31. März (Auszahlung 30. April) oder bis 15. Juli (Auszahlung 31. August). Später eingereichte Leistungen verfallen.",
+  "entfernt": true
+ },
+ "c111": {
+  "abschnitt": "archiv/fachliche-grundlage-applikationsentwicklung",
+  "text": "Hat die Arbeit Anteile auf Stufe K4 oder K5 (Anforderungen analysieren, Varianten und Konzept erarbeiten)? Nur nach Vorgabe programmieren (K3) ist zu wenig.",
+  "entfernt": true
+ },
+ "c112": {
+  "abschnitt": "archiv/fachliche-grundlage-applikationsentwicklung",
+  "text": "Gibt es ein Testkonzept mit wiederholbaren Testfällen, wo möglich automatisiert?",
+  "entfernt": true
+ },
+ "c113": {
+  "abschnitt": "archiv/fachliche-grundlage-applikationsentwicklung",
+  "text": "Wird Sicherheit von Anfang an berücksichtigt (Risiken, Massnahmen, Prüfung gegen das Sicherheitskonzept)?",
+  "entfernt": true
+ },
+ "c114": {
+  "abschnitt": "archiv/fachliche-grundlage-applikationsentwicklung",
+  "text": "Lassen sich die Pflichtwahl- und Wahlkriterien klar einer Handlungskompetenz zuordnen?",
+  "entfernt": true
+ },
+ "c115": {
+  "abschnitt": "archiv/fachliche-grundlage-applikationsentwicklung",
+  "text": "Sind die Beteiligten einbezogen (Anforderungen, Entwürfe, Entscheid für eine Variante)?",
+  "entfernt": true
+ },
+ "c116": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Durchführungsvariante gewählt: 10 Tage am Stück oder fragmentiert in höchstens 2 Monaten, mindestens in Halbtagen.",
+  "entfernt": true
+ },
+ "c117": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Die HKB passen zur Aufgabe; jedes gewählte HKB hat ein Lieferobjekt, und die Zuordnung stimmt.",
+  "entfernt": true
+ },
+ "c118": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Die Lieferobjekte sind SMART und klar messbar, ohne Mindest- oder Maximalangaben.",
+  "entfernt": true
+ },
+ "c119": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Die Aufgabe enthält nichts, was das Bewertungsraster bereits abdeckt (z. B. Reflexion oder Risikoanalyse).",
+  "entfernt": true
+ },
+ "c120": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Für Aussenstehende verständlich, ohne Konjunktiv («könnte», «sollte») und ohne Bonusarbeiten.",
+  "entfernt": true
+ },
+ "c121": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Keine reine Konzeptarbeit, keine Serienarbeit, keine fiktive Aufgabe: Handwerk und Kopfarbeit sind gefordert.",
+  "entfernt": true
+ },
+ "c122": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Wahlkriterien nur minimal angepasst; individuelle Kriterien objektiv messbar und korrekt abgestuft.",
+  "entfernt": true
+ },
+ "c123": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Die individuellen Kriterien vertiefen Lieferobjekte, ohne neue Lieferobjekte und ohne Wiederholungen.",
+  "entfernt": true
+ },
+ "c124": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Abhängigkeiten von anderen Personen oder Freigaben sind vertretbar.",
+  "entfernt": true
+ },
+ "c125": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Vorkenntnisse reichen, neue Lerninhalte bleiben im Rahmen, Vor- und Nacharbeiten sind abgegrenzt.",
+  "entfernt": true
+ },
+ "c126": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Grobzeitplan: 80 Stunden, aufgeteilt 60 % Lieferobjekte, 30 % Dokumentation, 10 % Projektmanagement; jedes Lieferobjekt hat Zeit, nichts ausserhalb der Lieferobjekte.",
+  "entfernt": true
+ },
+ "c127": {
+  "abschnitt": "archiv/fachliche-grundlage-edb",
+  "text": "Die Tage sind korrekt eingetragen (Schule, Feiertage); in den Bemerkungen steht, ob der Erstbesuch online oder vor Ort stattfindet.",
+  "entfernt": true
+ },
+ "c128": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Jedes Unterkriterium ist begründet, die Bewertung von HEX und NEX konsolidiert und das Fachgespräch vorbereitet.",
+  "entfernt": true
+ },
+ "c129": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Kandidat:in fragen, ob sie bzw. er körperlich und psychisch bereit ist; Ablauf erklären (15–20 Minuten Präsentation, danach rund 40 Minuten Fachgespräch); Handys aus.",
+  "entfernt": true
+ },
+ "c130": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Während der Präsentation keine Zwischenfragen, Notizen machen.",
+  "entfernt": true
+ },
+ "c131": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Vor dem Fachgespräch kurze Pause anbieten; Fragen vom Grossen ins Detail; wer nicht fragt, notiert.",
+  "entfernt": true
+ },
+ "c132": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Bei Plagiats- oder KI-Verdacht den Verdacht mit Fragen erhärten oder ausräumen.",
+  "entfernt": true
+ },
+ "c133": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Für Präsentation und Fachgespräch verlässt die VF den Raum; Punkte festlegen und pro Unterkriterium einen Satz schreiben.",
+  "entfernt": true
+ },
+ "c134": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Teile A, B und C mit der VF besprechen; nur die abweichenden Kriterien diskutieren.",
+  "entfernt": true
+ },
+ "c135": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "HEX signiert zuerst, dann die VF (nur ihren Teil). Bei Uneinigkeit nicht signieren, die CEX informieren und nur den Ablauf erklären, ohne Aussagen zur Bewertung.",
+  "entfernt": true
+ },
+ "c136": {
+  "abschnitt": "archiv/med-bewertung-und-kriterien",
+  "text": "Keine Note an VF oder Kandidat:in; Notizen zu Dokumentation, Präsentation und Fachgespräch in PkOrg hochladen.",
+  "entfernt": true
+ },
+ "c137": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Die HKB passen zur Aufgabe; jedes gewählte HKB A–E hat ein korrekt zugeordnetes Lieferobjekt.",
+  "entfernt": true
+ },
+ "c138": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Die Lieferobjekte sind SMART und klar messbar, ohne Mindest- oder Maximalangaben, als Liste statt Prosa, mit vorangestelltem HKB.",
+  "entfernt": true
+ },
+ "c139": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Die Detaileingabe enthält nichts, was das Bewertungsformular schon abdeckt.",
+  "entfernt": true
+ },
+ "c140": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Für Aussenstehende verständlich wie ein Briefing an eine Agentur; kein Konjunktiv («könnte», «sollte»), keine Bonusarbeiten.",
+  "entfernt": true
+ },
+ "c141": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Keine reine Konzeptarbeit, keine Serienarbeit, keine fiktiven Aufgaben oder Auftraggeber: Handwerk und Kopfarbeit sind gefordert.",
+  "entfernt": true
+ },
+ "c142": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Drei individuelle Kriterien: aus dem Katalog angepasst oder objektiv messbar, je 3–4 Unterkriterien, Gütestufen korrekt abgestuft.",
+  "entfernt": true
+ },
+ "c143": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Die individuellen Kriterien vertiefen Lieferobjekte, ohne neue Lieferobjekte und ohne Redundanz.",
+  "entfernt": true
+ },
+ "c144": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Abhängigkeiten von anderen Personen oder Stellen (Wetter, Freigaben) sind vertretbar.",
+  "entfernt": true
+ },
+ "c145": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Vorkenntnisse reichen, neue Lerninhalte bleiben zurückhaltend, Vor- und Nacharbeiten sind klar abgegrenzt.",
+  "entfernt": true
+ },
+ "c146": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Zeitplan: 80 Stunden in 10 aufeinanderfolgenden Arbeitstagen; 6 Tage Umsetzung und Journal, 1 Tag Projektplanung, 3 Tage Dokumentation.",
+  "entfernt": true
+ },
+ "c147": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Jedes Lieferobjekt bzw. individuelle Kriterium hat im Grobzeitplan ein sinnvolles Zeitkontingent; keine Aufgaben ausserhalb davon.",
+  "entfernt": true
+ },
+ "c148": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "Die Tage sind korrekt eingetragen (Schule, Feiertage); einen Nachteilsausgleich ergänzt die CEX erst nach der Freigabe.",
+  "entfernt": true
+ },
+ "c149": {
+  "abschnitt": "archiv/fachliche-grundlage-med",
+  "text": "In den Bemerkungen steht, ob der Erstbesuch online oder vor Ort stattfindet.",
+  "entfernt": true
+ },
+ "c150": {
+  "abschnitt": "schritt-0-vorbereitung",
+  "text": "EHB-Kurs besucht und Infoveranstaltung angeschaut (beides abrechenbar)"
+ },
+ "c151": {
+  "abschnitt": "schritt-0-vorbereitung",
+  "text": "PkOrg: Profil und Kontaktdaten aktuell"
+ },
+ "c152": {
+  "abschnitt": "schritt-0-vorbereitung",
+  "text": "IPA in PkOrg wählen (ab 14. Dezember) und Bewertungsformular herunterladen"
+ },
+ "c153": {
+  "abschnitt": "schritt-0-vorbereitung",
+  "text": "Informatik: KI-Richtlinie lesen: gilt neu ab QV 2027, mit KI-Nutzungsprotokoll im Anhang"
+ },
+ "c154": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "Informatik: Passt die Aufgabe zur Fachrichtung (Plattformentwicklung: HKB a–c plus d–f) und ist sie in 80 Stunden machbar?"
+ },
+ "c155": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "Informatik: Echte Arbeit mit Nutzen für den Betrieb, Ergebnis messbar, keine reine Konzeptarbeit"
+ },
+ "c156": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "Informatik: Projektmethode gewählt und begründet; IPERKA ist in Bern nicht zugelassen"
+ },
+ "c157": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "Informatik: In den Bemerkungen steht, ob der Erstbesuch online oder vor Ort ist"
+ },
+ "c158": {
+  "abschnitt": "schritt-2-kontakt-und-termine",
+  "text": "Über die History in PkOrg vorstellen und sagen, wie man dich erreicht"
+ },
+ "c159": {
+  "abschnitt": "schritt-2-kontakt-und-termine",
+  "text": "Informatik: Termine für Erstbesuch, 2. Besuch und Präsentation abmachen und in PkOrg eintragen"
+ },
+ "c160": {
+  "abschnitt": "schritt-2-kontakt-und-termine",
+  "text": "Informatik: NEX zur Präsentation einladen; zu Besuchen nur, wenn sie neu ist"
+ },
+ "c161": {
+  "abschnitt": "schritt-2-kontakt-und-termine",
+  "text": "Termine in den eigenen Kalender übernehmen"
+ },
+ "c162": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "Vorstellen und Rollen klären; die Kandidat:in erklärt die Aufgabe in eigenen Worten"
+ },
+ "c163": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "Arbeitsplatz: ungestört, keine anderen Aufgaben neben der IPA, alle Mittel vorhanden"
+ },
+ "c164": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "Informatik: Zeitplan nach der gewählten Projektmethode anschauen"
+ },
+ "c165": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "Informatik: Fragen, welche KI-Tools geplant sind, und auf das KI-Nutzungsprotokoll hinweisen"
+ },
+ "c166": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "Hinweise: Abgabe ohne Toleranz, Backup ist Sache der Kandidat:in, Krankheit sofort melden (Arztzeugnis ab Tag 1)"
+ },
+ "c167": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "Informatik: Die vF führt das Beobachtungsprotokoll, mindestens ein Eintrag pro Tag"
+ },
+ "c168": {
+  "abschnitt": "schritt-4-zweitbesuch",
+  "text": "Zeitplan und Arbeitsjournal anschauen, Abweichungen begründen lassen"
+ },
+ "c169": {
+  "abschnitt": "schritt-4-zweitbesuch",
+  "text": "Produkt oder Prototyp zeigen lassen und ein paar Fragen dazu stellen"
+ },
+ "c170": {
+  "abschnitt": "schritt-4-zweitbesuch",
+  "text": "Auffälliges ansprechen, zum Beispiel Teile, die nach nicht deklarierter KI aussehen"
+ },
+ "c171": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Mit der anderen Expert:in absprechen, wer in PkOrg schreibt: Einträge können sich überschreiben"
+ },
+ "c172": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Bericht lesen: bewertet wird nur, was im Bericht, im Anhang oder an der Präsentation vorkommt"
+ },
+ "c173": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Jedes Kriterium mit Seitenzahl begründen; bei gleicher Meinung die Begründung der vF übernehmen"
+ },
+ "c174": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Informatik: KI-Nutzungsprotokoll prüfen; bei Zweifeln Fragen fürs Fachgespräch notieren"
+ },
+ "c175": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "Informatik: Fragen für die 6 Themenkomplexe vorbereiten und gemeinsam abstimmen"
+ },
+ "c176": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "Kandidat:in fragen, ob sie bereit ist, und den Ablauf erklären"
+ },
+ "c177": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "Während der Präsentation keine Fragen; Notizen machen"
+ },
+ "c178": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "Fachgespräch: jedes Thema vom Allgemeinen ins Detail; die vF darf zuhören, aber nichts sagen"
+ },
+ "c179": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "Ohne Kandidat:in: Präsentation und Fachgespräch bewertet ihr allein, die übrigen Teile bereinigt ihr mit der vF"
+ },
+ "c180": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "Informatik: Signieren in PkOrg. Ist die vF nicht einverstanden, beurteilt ein weiterer Experte"
+ },
+ "c181": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "Kurzes, ehrliches Feedback an die Kandidat:in, ohne Note und ohne «bestanden»"
+ },
+ "c182": {
+  "abschnitt": "schritt-7-abrechnung-und-abschluss",
+  "text": "Zeit pro Aufgabe mit kurzem Kommentar erfassen; Mehrzeit begründen"
+ },
+ "c183": {
+  "abschnitt": "schritt-7-abrechnung-und-abschluss",
+  "text": "Reise: ÖV Halbtax 2. Klasse oder CHF –.70 pro km"
+ },
+ "c184": {
+  "abschnitt": "schritt-7-abrechnung-und-abschluss",
+  "text": "Einreichen bis 31. März (Auszahlung 15. Mai) oder bis 15. Juli (Auszahlung 31. August)"
+ },
+ "c185": {
+  "abschnitt": "schritt-7-abrechnung-und-abschluss",
+  "text": "Notizen und Protokolle in PkOrg hochladen"
+ },
+ "c186": {
+  "abschnitt": "was-bei-edb-anders-ist",
+  "text": "Jedes gewählte HKB hat ein Lieferobjekt; die Lieferobjekte sind messbar",
+  "entfernt": true
+ },
+ "c187": {
+  "abschnitt": "was-bei-edb-anders-ist",
+  "text": "Zwei Wahlkriterien und zwei individuelle Kriterien, ohne neue Lieferobjekte",
+  "entfernt": true
+ },
+ "c188": {
+  "abschnitt": "was-bei-edb-anders-ist",
+  "text": "Grobzeitplan: 80 Stunden, jedes Lieferobjekt mit Zeitkontingent",
+  "entfernt": true
+ },
+ "c189": {
+  "abschnitt": "schritt-0-vorbereitung",
+  "text": "EDB: IPA-Handbuch EDB und Prüfungsbedingungen EDB lesen"
+ },
+ "c190": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "EDB: Eher konzeptionell (Analyse, Prozesse, Konzepte) mit funktionalem Prototyp und Nutzen für den Betrieb"
+ },
+ "c191": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "EDB: Jedes gewählte HKB hat ein Lieferobjekt; die Lieferobjekte sind messbar"
+ },
+ "c192": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "EDB: Zwei Wahlkriterien und zwei individuelle Kriterien, ohne neue Lieferobjekte"
+ },
+ "c193": {
+  "abschnitt": "schritt-1-validierung",
+  "text": "EDB: Grobzeitplan: 80 Stunden, jedes Lieferobjekt mit Zeitkontingent; 10 Tage am Stück oder verteilt auf höchstens 2 Monate"
+ },
+ "c194": {
+  "abschnitt": "schritt-2-kontakt-und-termine",
+  "text": "EDB: Die Kandidat:in schlägt Erst- und Zwischenbesuch vor; Präsentation abmachen und in PkOrg eintragen"
+ },
+ "c195": {
+  "abschnitt": "schritt-2-kontakt-und-termine",
+  "text": "EDB: NEX zur Präsentation einladen; zum Zwischenbesuch darf sie mitkommen"
+ },
+ "c196": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "EDB: Grobzeitplan und Lieferobjekte anschauen"
+ },
+ "c197": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "EDB: Hinweisen: KI ist erlaubt, wenn deklariert; Quellen und Prompts gehören in den Anhang"
+ },
+ "c198": {
+  "abschnitt": "schritt-3-erstbesuch",
+  "text": "EDB: Abgabe um 18:00 Uhr (Start am Mittag: 13:00 Uhr), alle Dateien als ein Archiv"
+ },
+ "c199": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "EDB: KI-Deklaration, Quellen und Prompts im Anhang prüfen; bei Zweifeln Fragen notieren"
+ },
+ "c200": {
+  "abschnitt": "schritt-5-dokumentation-lesen-und-vorbereiten",
+  "text": "EDB: Fragen für die 4 Themenblöcke vorbereiten und gemeinsam abstimmen"
+ },
+ "c201": {
+  "abschnitt": "schritt-6-praesentation-bewertung-feedback",
+  "text": "EDB: Signieren in PkOrg. Unterschreibt die vF nicht, wird die Arbeit überprüft"
+ }
+}

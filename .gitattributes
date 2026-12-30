@@ -1,0 +1,12 @@
+# Zeilenenden einheitlich, Skripte immer mit LF
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+
+# Binärdateien nicht als Text behandeln
+*.docx binary
+*.pdf binary
+*.png binary
+
+# Grosse generierte Datei in Diffs nicht anzeigen
+assets/fonts.css -diff linguist-generated
